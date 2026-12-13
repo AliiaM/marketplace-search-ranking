@@ -1,0 +1,7 @@
+*.csv
+*.csv.gz
+*.txt
+!requirements.txt
+*.cbm
+__pycache__/
+.ipynb_checkpoints/
